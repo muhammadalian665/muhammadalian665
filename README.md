@@ -1,16 +1,27 @@
-## Hi there 👋
+# Muhammad Alian
 
-<!--
-**muhammadalian665/muhammadalian665** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack software engineer focused on system design and software architecture.
 
-Here are some ideas to get you started:
+I build web systems end to end, and I care most about the parts users never see: data that stays correct under load, boundaries that keep the code easy to change, and decisions written down so the next engineer knows why.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+
+- End-to-end product features, from requirements to tested code
+- API and backend design: contracts, authentication, role-based access
+- Data modelling and integrity: transactions, constraints, concurrency
+- Architecture: modular boundaries, trade-offs, decision records
+
+### How I build
+
+- Requirements first, code second
+- Correctness over cleverness
+- Every important decision has a written "why"
+- AI-assisted, human-reviewed
+
+### Now
+
+Building portfolio projects around real-world system design problems. Write-ups coming soon.
+
+### Find me
+
+[Portfolio](https://muhammad-alian-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammadalian)
